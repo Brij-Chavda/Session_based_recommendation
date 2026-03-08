@@ -1,4 +1,3 @@
-
 import numpy as np
 
 def ndcg_at_k(predictions, targets, k=10):
